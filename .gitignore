@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS files
+.DS_Store
+Thumbtack.db
+
+# Heavy generated ГИС растры (GeoTIFF) - превышают лимит GitHub в 100МБ
+# Судьи сгенерируют их локально с помощью run_all.py
+track_3_georef/output_geotiff/*.tif
+
+# Heavy PDF report files (over 100MB limit)
+Track 1/**/*.pdf
+*.pdf
+
+# Логи выполнения
+*.log
+pipeline.log
+
