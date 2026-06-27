@@ -57,7 +57,7 @@ python3 run_all.py
 
 ```bash
 # 1. Клонируйте репозиторий и перейдите в корень проекта:
-cd "/Users/arslansuleimenov/Desktop/Hackathon 2.0/terra-soviet-pipeline"
+cd terra-soviet-pipeline
 
 # 2. Создайте и активируйте виртуальное окружение:
 python3 -m venv venv
